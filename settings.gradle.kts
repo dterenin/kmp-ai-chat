@@ -1,4 +1,4 @@
-rootProject.name = "speedrun"
+rootProject.name = "KMP-AIchat-speedrun"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {
